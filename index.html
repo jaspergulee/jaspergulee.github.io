@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="email=no">
+<title>Jasper Lee</title>
+<meta name="description" content="Jasper Lee studies statistics at the University of Chicago.">
+<meta property="og:title" content="Jasper Lee">
+<meta property="og:description" content="Jasper Lee studies statistics at the University of Chicago.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jaspergulee.github.io/">
+<meta property="og:image" content="https://jaspergulee.github.io/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <b>Jasper Lee</b>
+  <nav>
+    <a href="resume.pdf">Résumé</a>
+    <a href="https://github.com/jaspergulee">GitHub</a>
+    <a href="https://www.linkedin.com/in/jaspergulee/">LinkedIn</a>
+    <button popovertarget="email">Email</button>
+  </nav>
+</header>
+
+<div class="intro">
+
+  <!-- 1. Greeting -->
+  <h1>Hi, I'm Jasper.<br>I study statistics at UChicago.</h1>
+
+  <!-- 2. Portrait -->
+  <figure class="photo portrait"><img src="photos/me.jpg" alt="Jasper Lee"></figure>
+
+</div>
+
+<p class="lead">They say everyone has their own frequency. This is mine.</p>
+
+<!-- Parts 3 to 7 open and close with a click. The line beside a name is flat while the part is closed. A click makes it crackle and turns it into a waveform.
+     data-wave names the waveform: sine, square, saw, chirp or heart. To have a part open from the start, write the word open after it. -->
+
+<!-- 3. About me. Its line turns into the dial. One <li> is one stop on the dial. data-waves: how many waves fit across the screen. One <figure> is one photo, or a few, with one caption. -->
+<details data-wave="sine">
+<summary><h2>About me</h2></summary>
+<div class="stories">
+  <ul id="stories">
+    <li data-waves="2.5"><b>Awe</b> I collect moments that remind me the world is wider and deeper than I thought.
+      <figure><img src="photos/awe-1.jpg" alt="Jasper smiling on a cliff, with a wide blue sea behind."><figcaption>Walking down Korea’s east coast</figcaption></figure>
+      <figure><img src="photos/awe-2.jpg" alt="A round, green view of the night sky, full of stars."><figcaption>Stars in night vision</figcaption></figure>
+      <figure><img src="photos/awe-3.jpg" alt="Jasper with an arm around a white llama."><figcaption>A llama friend in Utah</figcaption></figure>
+    </li>
+    <li data-waves="9"><b>Camera</b> I love taking photos like I’m going into battle.
+      <figure><img src="photos/camera-1.jpg" alt="Jasper in a black rain jacket on a bright street at night, shooting with a camera wrapped in a plastic bag."><figcaption>Shibuya in the rain</figcaption></figure>
+      <figure><img src="photos/camera-2.jpg" alt="Jasper in a mirror, with a big camera in front of the face."><figcaption>In the mirror</figcaption></figure>
+      <figure><img src="photos/camera-3.jpg" alt="Jasper from behind, with a big backpack, taking a photo of Los Angeles from a hill."><figcaption>Above Los Angeles</figcaption></figure>
+    </li>
+    <li data-waves="16"><b>Crowds</b> I watch concert videos for the music, the band, and just as much for the crowd. I’m a huge fan of Korean indie music, especially HYUKOH and The Black Skirts.
+      <figure>
+        <img src="photos/crowds-1.jpg" alt="A hand raised over a crowd full of phones, in front of a festival stage.">
+        <img src="photos/crowds-2.jpg" alt="Beams of light above a big screen: the band sits on the floor, with a huge crowd behind.">
+        <img src="photos/crowds-3.jpg" alt="Jasper in the middle of a concert crowd, hair wet from the rain.">
+        <figcaption>This is the feeling I go wild for.</figcaption>
+      </figure>
+    </li>
+    <li data-waves="12"><b>Guitar</b> I’m learning to play songs by my favorite bands! Currently working on A Cruel Angel’s Thesis.
+      <figure>
+        <img src="photos/guitar-1.jpg" alt="Jasper playing an electric guitar in red stage light, with feather wings on the back.">
+        <img src="photos/guitar-2.jpg" alt="Jasper smiling into a microphone on stage, with red wings and a green guitar.">
+        <figcaption>On stage, with wings</figcaption>
+      </figure>
+    </li>
+    <li data-waves="4"><b>Cafes</b> One day I want to open a large cafe with a view, where strangers end up talking.
+      <figure><img src="photos/cafes-1.jpg" alt="A long building of glass and concrete on a green hill, looking out over the sea."><figcaption>A cafe by the sea in Jeju</figcaption></figure>
+    </li>
+    <li data-waves="1.5"><b>Sleep</b> I really love sleeping outside!
+      <figure><img src="photos/sleep-1.jpg" alt="Jasper in a sleeping bag at night, next to a wall of stones, looking worn out."><figcaption>No, really.</figcaption></figure>
+    </li>
+  </ul>
+</div>
+</details>
+
+<!-- 4. Projects. A click on a cover opens the project. -->
+<details data-wave="square">
+<summary><h2>Projects</h2></summary>
+<div class="covers">
+  <div>
+    <a href="https://jaspergulee.github.io/3d-surface-learning/"><img src="photos/cover-tooth.jpg" alt="Live demo of 3D Surface Learning: a tooth with thin blue lines, and an orange marble that has rolled along it to a small flag."></a>
+    <h3>3D Surface Learning <small>KNU AI in Medical Informatics Lab, 2026</small></h3>
+    <p>I designed a deep learning method that finds landmarks on 3D tooth scans and always answers on the tooth itself.</p>
+    <p><a href="https://jaspergulee.github.io/3d-surface-learning/">Live Demo</a> <a href="https://github.com/jaspergulee/3d-surface-learning">Code</a></p>
+  </div>
+  <div>
+    <a href="https://jaspergulee.github.io/gyeonggi-cafe-location/"><img src="photos/cover-cup.jpg" alt="Live dashboard of Uncommon Cafes: a coffee cup from above, holding a map of the province around Seoul with red dots along the roads."></a>
+    <h3>Uncommon Cafes <small>Independent project, 2026</small></h3>
+    <p>I ranked 510,000 roadside sites around Seoul by how likely a large cafe is to open there.</p>
+    <p><a href="https://jaspergulee.github.io/gyeonggi-cafe-location/">Live Dashboard</a> <a href="https://github.com/jaspergulee/gyeonggi-cafe-location">Code</a></p>
+  </div>
+</div>
+</details>
+
+<!-- 5. Experience -->
+<details data-wave="saw">
+<summary><h2>Experience</h2></summary>
+<div class="rows">
+  <div class="row">
+    <h3>KNU AI in Medical Informatics Lab <small>Research intern, 2026</small></h3>
+    <p>I designed 3D Surface Learning here. It cut the average error by 17 to 23%.</p>
+  </div>
+  <div class="row">
+    <h3>MolCube <small>Research intern, 2024</small></h3>
+    <p>I narrowed 13,656 genes to 41 candidate biomarkers for lung disease. <span>Co-first</span> author, under revision at Heliyon.</p>
+  </div>
+  <div class="row">
+    <h3>USC Neural Vitality Lab <small>Research assistant, 2023 to 2024</small></h3>
+    <p>I joined heart rates from watches with surveys of daily emotion, for a study of older adults.</p>
+  </div>
+</div>
+</details>
+
+<!-- 6. Education. The newest school first: name and years, one photo, a line or two. -->
+<details data-wave="chirp">
+<summary><h2>Education</h2></summary>
+<div class="schools">
+  <div>
+    <h3>University of Chicago <span>2026 to 2029</span></h3>
+    <figure class="photo"><img src="photos/education-1.jpg" alt="Five friends, arms around each other, under an iron gate with a red banner that says Welcome to UChicago."></figure>
+    <p>B.S. in Statistics, expected June 2029. I plan to savor the Chicago winter.</p>
+    <p>I’m exploring ways to apply statistics to the world!</p>
+  </div>
+  <div>
+    <h3>University of Southern California <span>2023 to 2024</span></h3>
+    <figure class="photo"><img src="photos/education-2.jpg" alt="Jasper on a wide brick square at USC, arms open and face turned up to the sun."></figure>
+    <p>I soaked up the LA sun, and studied cognitive science and applied mathematics until I transferred.</p>
+  </div>
+</div>
+</details>
+
+<!-- 7. The story behind the picture -->
+<details class="army" data-wave="heart">
+<summary>
+  <h2>Want to know the story behind this picture?</h2>
+  <span class="photo sheet"><img src="photos/score-sheet.jpg" alt="Seven lines of a test score sheet. The range card line has blue initials under GO and red initials under NO-GO."></span>
+  <small>My score sheet: a red NO-GO from the first try, a blue GO from the second.</small>
+</summary>
+<div class="story">
+  <div>
+    <h2>The Range Card</h2>
+<small>Infantry, Korea, 2024 to 2026</small>
+<p>During my service, I took the test for the U.S. Army Expert Infantryman Badge. One task was to draw a range card, a map of the ground your weapon covers, in twenty minutes.</p>
+<p>I’d never really practiced it because I thought it was one of the easiest lanes. After four hours in line in the rain, I realized I wasn't ready. I handed in a card that was barely half finished. One more miss and I was going home.</p>
+<p>It felt like it was all over. But I told myself to focus on what was right in front of me, one line at a time.</p>
+<p>On the second try, the wet card wouldn't take ink. I kept drawing anyway, pressing the lines into the plastic. The grader looked at it for five seconds, asked for my score sheet, and took out a blue pen.</p>
+<p>I learned from that day the only way through something that feels impossible is to give your full attention to what's right in front of you.</p>
+<p>I earned the badge, then trained 44 others for the same test. Six of them passed.</p>
+    <p>I also led a four-person team of American and Korean soldiers, and was awarded the U.S. Army Commendation Medal for strengthening collaboration between the two.</p>
+  </div>
+  <figure class="photo wide"><img src="photos/army-1.jpg" alt="Jasper in helmet and uniform, looking down with a gloved hand at the mouth."></figure>
+</div>
+</details>
+
+<!-- 8. Last line -->
+<footer><p>Same wavelength? <button popovertarget="email">Write to me.</button></p></footer>
+
+<!-- The address that appears after a click on "Email" or "Write to me." The script adds a Copy button. -->
+<div id="email" popover>jglee@uchicago.edu</div>
+
+<script src="dial.js"></script>
+</body>
+</html>
